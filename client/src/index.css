@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #502D48;
+  --color-dusty-rose: #B76E79;
+  --color-peach: #F8DDD4;
+  --color-ivory: #FAF8F6;
+  --color-espresso: #2D232B;
+  --color-muted: #71656E;
+  --color-divider: #E9E2E6;
+  --font-heading: "Manrope", sans-serif;
+--font-body: "DM Sans", sans-serif;
+}
+@layer base {
+  body {
+    @apply bg-ivory text-espresso font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
